@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Engine3D/Engine3D.csproj" Id="ea7e85ff-63ab-46c5-9862-29317f363dcc" />
+  <Project Path="LinearAlgebraCsharpe/LinearAlgebraCsharpe.csproj" Id="250337ca-0781-4ae8-8fa8-826a74be9e40" />
+</Solution>
